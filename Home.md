@@ -68,6 +68,33 @@ Human Review
 (Test Improvements & Coverage)
 
 
+Postman
+(API Tests)
+   |
+   v
+Mock Servers
+(PolicyCenter)
+   |
+   v
+Newman
+(Local / Docker / CI)
+   |
+   v
+Test Results (JSON)
+   |
+   v
+jq (Filtering)
+   |
+   v
+LM Studio
+(Local LLaMA)
+   |
+   v
+Human QA Decisions
+
+
+
+
 **Important:**  
 AI is intentionally **outside** the CI pass/fail path.
 
