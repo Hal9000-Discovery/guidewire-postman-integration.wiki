@@ -1,0 +1,27 @@
+## 📘 Wiki Navigation
+
+### Overview
+- [[AI-Assisted API Testing with Postman, Guidewire & Local LLMs|Home]]
+
+### Guidewire & API Testing
+- [[Guidewire PolicyCenter Architecture & Testing Strategy]]
+- [[Postman Collections & Test Design]]
+- [[Mock Servers for PolicyCenter & BillingCenter]]
+
+### Automation & CI/CD
+- [[Dockerized Test Execution]]
+- [[GitHub Actions – CI Pipeline]]
+- [[Test Results & Reporting]]
+
+### Analysis & Tooling
+- [[JSON Analysis with jq]]
+
+### AI-Assisted QA
+- [[Local AI with LM Studio]]
+- [[Postman to LM Studio Integration]]
+- [[AI-Assisted Test Analysis Workflow]]
+
+### Reference
+- [[Repository Structure & Conventions]]
+- [[Best Practices & Lessons Learned]]
+- [[Future Enhancements]]
