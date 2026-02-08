@@ -1,6 +1,3 @@
-### **Local AI with LM Studio**
-
-```markdown
 # Local AI with LM Studio
 
 LM Studio is used to run Large Language Models locally.
