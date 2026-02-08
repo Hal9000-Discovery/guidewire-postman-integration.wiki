@@ -1,7 +1,3 @@
-
----
-
-## 📄 Page 9  
 ### **Local AI with LM Studio**
 
 ```markdown
