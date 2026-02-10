@@ -40,7 +40,7 @@ AI Analysis
    |
    v
 Human QA Decisions
-
+```
 
 ### Step 1: Design and Run Tests in Postman (Local)
 Purpose
@@ -69,7 +69,7 @@ Assertions behave as expected
 
 Mock responses are correct
 
-Step 2: Execute Tests Against Mock Servers
+### Step 2: Execute Tests Against Mock Servers
 Purpose
 
 Mocks provide deterministic behavior and remove backend dependencies.
@@ -91,7 +91,7 @@ Error conditions
 
 Mocks are treated as contracts, not placeholders.
 
-Step 3: Commit and Push Changes to GitHub
+### Step 3: Commit and Push Changes to GitHub
 Purpose
 
 Once tests are stable locally, changes are version-controlled.
@@ -115,7 +115,7 @@ git push origin main
 
 At this point, CI/CD takes over.
 
-Step 4: GitHub Actions Triggers CI Pipeline
+### Step 4: GitHub Actions Triggers CI Pipeline
 Purpose
 
 GitHub Actions provides automated, repeatable execution.
@@ -137,7 +137,7 @@ Runs Newman
 
 Produces test artifacts
 
-Step 5: Run Postman Tests with Newman (CI)
+### Step 5: Run Postman Tests with Newman (CI)
 Purpose
 
 Newman executes Postman collections non-interactively.
@@ -156,7 +156,7 @@ For regression runs
 
 For reproducible automation
 
-Step 6: GitHub Actions YAML (Relevant Snippet)
+### Step 6: GitHub Actions YAML (Relevant Snippet)
 Purpose
 
 Defines how tests run in CI.
@@ -173,7 +173,7 @@ Example step in .github/workflows/postman-ci.yml:
 
 Artifacts such as newman-results.json can be uploaded for review.
 
-Step 7: Review Newman Test Results
+### Step 7: Review Newman Test Results
 Purpose
 
 Separate execution from analysis.
@@ -192,7 +192,7 @@ newman-results.json
 
 The JSON file becomes the source of truth for analysis.
 
-Step 8: Analyze Results with jq (Local)
+### Step 8: Analyze Results with jq (Local)
 Purpose
 
 Reduce large JSON files into focused signals.
@@ -214,7 +214,7 @@ jq Filtering
         v
 Small, Focused JSON
 
-Step 9: AI-Assisted Analysis with LM Studio
+### Step 9: AI-Assisted Analysis with LM Studio
 Purpose
 
 Use AI to assist human reasoning, not automate decisions.
@@ -266,7 +266,7 @@ Test execution
 
 Automatic commits
 
-Step 10: Human Review and Test Improvement
+### Step 10: Human Review and Test Improvement
 Purpose
 
 This is the final and most important step.
