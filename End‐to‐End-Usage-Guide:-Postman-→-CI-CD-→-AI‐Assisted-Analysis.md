@@ -90,17 +90,14 @@ Error conditions
 Mocks are treated as contracts, not placeholders.
 
 ### Step 3: Commit and Push Changes to GitHub
-Purpose
+- Purpose
 
 Once tests are stable locally, changes are version-controlled.
 
-Typical files committed
-
-Postman collection JSON
-
-Environment files
-
-Mock definitions
+- Typical files committed
+- Postman collection JSON
+- Environment files
+- Mock definitions
 
 Documentation updates
 
@@ -138,7 +135,7 @@ Produces test artifacts
 ### Step 5: Run Postman Tests with Newman (CI)
 Purpose
 
-Newman executes Postman collections non-interactively.
+- Newman executes Postman collections non-interactively.
 
 Newman command (local or CI)
 newman run policycenter-tests/PolicyCenter_API_Tests.postman_collection.json \
@@ -148,11 +145,9 @@ newman run policycenter-tests/PolicyCenter_API_Tests.postman_collection.json \
 
 When to use Newman
 
-In CI pipelines
-
-For regression runs
-
-For reproducible automation
+- In CI pipelines
+- For regression runs
+- For reproducible automation
 
 ### Step 6: GitHub Actions YAML (Relevant Snippet)
 Purpose
