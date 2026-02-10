@@ -44,28 +44,25 @@ Human QA Decisions
 
 ### Step 1: Design and Run Tests in Postman (Local)
 Purpose
+This step is where tests are authored and validated.
 
-- This step is where tests are authored and validated.
-
-What you do in Postman
-
+**Actions in Postman**
 - Create or update requests in the Postman collection
 - Add assertions using pm.test()
 - Configure environments to point to mock servers
 
 Example assertion:
 
+```assertion
 pm.test("Status code is 200", () => {
   pm.response.to.have.status(200);
 });
+```
 
-When to stop here
-
-Requests pass locally
-
-Assertions behave as expected
-
-Mock responses are correct
+**Exit Criteria**
+- Requests pass locally
+- Assertions behave as expected
+- Mock responses are correct
 
 ### Step 2: Execute Tests Against Mock Servers
 Purpose
