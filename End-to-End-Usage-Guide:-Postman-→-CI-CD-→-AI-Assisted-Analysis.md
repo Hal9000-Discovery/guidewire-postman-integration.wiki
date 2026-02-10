@@ -105,6 +105,43 @@ git commit -m "Add PolicyCenter API tests and mock scenarios"
 git push origin main
 ```
 
+Alternatively
+
+## Step 3: Commit, Push, and Create a Pull Request
+
+### Purpose
+Introduce a **review and validation step** before changes are merged into the main branch.  
+This reflects real-world team workflows and enforces quality and traceability.
+
+---
+
+### 3.1 Update Files Locally
+
+All changes should be made and verified locally before committing.
+
+Examples:
+- Updating the Postman collection
+- Modifying mock server responses
+- Updating documentation (e.g., `README.md`)
+- Adjusting CI configuration
+
+Verify changes locally before proceeding.
+
+---
+
+### 3.2 Create a Feature Branch
+
+Changes should never be committed directly to `main`.
+
+Create a feature branch:
+
+```bash
+git checkout -b feature/update-readme-and-tests
+
+
+
+
+
 Once pushed, CI/CD takes over.
 
 ### Step 4: GitHub Actions Triggers CI Pipeline
