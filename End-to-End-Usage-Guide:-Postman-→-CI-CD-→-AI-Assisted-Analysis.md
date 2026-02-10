@@ -43,7 +43,8 @@ Human QA Decisions
 ```
 
 ### Step 1: Design and Run Tests in Postman (Local)
-Purpose
+**Purpose**
+
 This step is where tests are authored and validated.
 
 **Actions in Postman**
@@ -65,25 +66,23 @@ pm.test("Status code is 200", () => {
 - Mock responses are correct
 
 ### Step 2: Execute Tests Against Mock Servers
-Purpose
+**Purpose**
 
 Mocks provide deterministic behavior and remove backend dependencies.
 
+```
 Postman Tests
      |
      v
 Mock Server
 (Controlled Responses)
-
+```
 
 Mock servers simulate:
 
-Policy lifecycle states
-
-Coverage combinations
-
-Error conditions
-
+- Policy lifecycle states
+- Coverage combinations
+- Error conditions
 Mocks are treated as contracts, not placeholders.
 
 ### Step 3: Commit and Push Changes to GitHub
