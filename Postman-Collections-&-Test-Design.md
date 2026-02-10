@@ -8,12 +8,15 @@ Postman is used for **API test design and organization**, not just request execu
 
 Collections are organized by intent and scope:
 
+
+```text
 PolicyCenter_API_Tests
 ├── 01_HealthChecks
 ├── 02_Policies
 ├── 03_Coverages
 ├── 04_NegativeScenarios
 └── 99_AI_Assistants
+```
 
 
 ---
