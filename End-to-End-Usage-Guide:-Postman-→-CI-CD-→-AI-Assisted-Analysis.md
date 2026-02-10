@@ -86,25 +86,26 @@ Mock servers simulate:
 Mocks are treated as contracts, not placeholders.
 
 ### Step 3: Commit and Push Changes to GitHub
-- Purpose
+**Purpose**
 
 Once tests are stable locally, changes are version-controlled.
+Version control captures test changes and triggers CI.
 
-- Typical files committed
+**Typical files committed**
 - Postman collection JSON
 - Environment files
 - Mock definitions
+- Documentation updates
 
-Documentation updates
-
-Git commands
+**Git commands**
+```
 git status
 git add .
 git commit -m "Add PolicyCenter API tests and mock scenarios"
 git push origin main
+```
 
-
-At this point, CI/CD takes over.
+Once pushed, CI/CD takes over.
 
 ### Step 4: GitHub Actions Triggers CI Pipeline
 Purpose
