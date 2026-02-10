@@ -42,7 +42,7 @@ AI Analysis
 Human QA Decisions
 
 
-Step 1: Design and Run Tests in Postman (Local)
+**Step 1: Design and Run Tests in Postman (Local)
 Purpose
 
 This step is where tests are authored and validated.
