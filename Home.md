@@ -42,38 +42,13 @@ This project shows how to:
 ---
 
 ## High-Level Architecture
-Developer
-│
-▼
-Postman (API Test Design)
-│
-▼
-Mock Servers
-(PolicyCenter / BillingCenter)
-│
-▼
-Newman (CLI / Docker / CI)
-│
-▼
-newman-results.json
-│
-▼
-jq (Filter & Extract Signals)
-│
-▼
-LM Studio (Local LLaMA Model)
-│
-▼
-Human Review
-(Test Improvements & Coverage)
-
-
+```text
 Postman
-(API Tests)
+(API Test Design)
    |
    v
 Mock Servers
-(PolicyCenter)
+(PolicyCenter / BillingCenter)
    |
    v
 Newman
@@ -83,14 +58,16 @@ Newman
 Test Results (JSON)
    |
    v
-jq (Filtering)
+jq
+(Filter & Extract Signals)
    |
    v
 LM Studio
-(Local LLaMA)
+(Local LLaMA Model)
    |
    v
 Human QA Decisions
+```
 
 
 
