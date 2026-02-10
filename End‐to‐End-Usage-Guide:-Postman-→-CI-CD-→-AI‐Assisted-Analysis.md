@@ -45,15 +45,13 @@ Human QA Decisions
 ### Step 1: Design and Run Tests in Postman (Local)
 Purpose
 
-This step is where tests are authored and validated.
+- This step is where tests are authored and validated.
 
 What you do in Postman
 
-Create or update requests in the Postman collection
-
-Add assertions using pm.test()
-
-Configure environments to point to mock servers
+- Create or update requests in the Postman collection
+- Add assertions using pm.test()
+- Configure environments to point to mock servers
 
 Example assertion:
 
