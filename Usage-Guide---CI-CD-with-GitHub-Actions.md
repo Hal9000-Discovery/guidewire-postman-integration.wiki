@@ -120,11 +120,22 @@ Open your project folder and confirm:
 
 ← Next: [[Usage Guide – Newman Execution & Reports]]
 
+***
+** Open .gitignore
 
+```
+# Ignore Newman test output
+policycenter-tests/newman-results.json
 
+```
 
-
-
+```
+git add .gitignore
+git commit -m "Ignore Newman generated results file"
+git push origin main
+````
+Commit and push
+<img width="625" height="1014" alt="GitBash_commit and push" src="https://github.com/user-attachments/assets/09264918-6cb6-489a-8b4c-8728f8647c01" />
 
 
 
