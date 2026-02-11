@@ -66,7 +66,7 @@ Update mocks when:
 ***
 **Mock Server**
 
-<img width="1805" height="759" alt="MockServer_PolicyCenter" src="https://github.com/user-attachments/assets/0864c411-ba61-41c6-ab58-1f2d9a9dc399" />
+<img width="2300" height="759" alt="MockServer_PolicyCenter" src="https://github.com/user-attachments/assets/0864c411-ba61-41c6-ab58-1f2d9a9dc399" />
 
 
 
