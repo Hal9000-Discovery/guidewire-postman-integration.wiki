@@ -317,10 +317,33 @@ GitHub Actions automatically runs.
 You do NOT manually run CI.
 
 
+***
+**Updated YAML (With Comments + added PR and Workflow button) sections
+
+
+<img width="974" height="668" alt="Yaml_RunWorkflow Dispatch and PR" src="https://github.com/user-attachments/assets/e70c54d1-ede8-4fee-999d-454be08290d2" />
+
+
+How to add file to trigger github actions
+```
+git status
+git add .github/workflows/postman-ci.yml
+git commit -m "Update CI workflow"
+git push origin main
+
+```
+
+
+if you want to stage everything
+```
+git add .
+git commit -m "Update CI workflow, documentation, and test configuration"
+git push origin main
+```
 
 
 
-
-
+<img width="753" height="532" alt="GitHub_add_commit_push" src="https://github.com/user-attachments/assets/fa970d97-f5a6-4576-9634-d6d4756e665f" />
+<img width="1352" height="362" alt="Run GitHub Actions again" src="https://github.com/user-attachments/assets/132ea3f1-6815-41d7-b309-0f733cb04cb5" />
 
 ← Back to [[End-to-End Usage Guide]]
