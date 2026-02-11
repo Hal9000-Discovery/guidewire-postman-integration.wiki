@@ -34,7 +34,17 @@ Git Push / Merge
        |
        v
 GitHub Actions
+       |
+       v
+Newman CLI
+
 ```
+The pipeline:
+- Checks out the repository
+- Runs Newman
+- Produces test artifacts
+
+
 
 ***
 **Role of Pull Requests**
