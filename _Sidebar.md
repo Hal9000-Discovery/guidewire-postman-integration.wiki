@@ -31,3 +31,5 @@
 - [[Usage Guide ‐ Local Development with Postman]]
 - [[Usage Guide - Mock Servers Setup]]
 - [[Usage Guide - CI/CD with GitHub Actions]]
+- [[Usage Guide - Newman Execution & Reports]]
+- [[Usage Guide - AI-Assisted Analysis with LM Studio]]
