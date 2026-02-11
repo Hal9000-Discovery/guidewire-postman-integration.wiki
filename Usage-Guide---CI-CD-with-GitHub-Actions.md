@@ -139,8 +139,27 @@ Commit and push
 
 
 
+***
+Here's the actual flow:
 
-
+```
+Local Postman Tests
+      |
+      v
+Git Commit
+      |
+      v
+Push / Merge to main
+      |
+      v
+GitHub Actions
+      |
+      v
+Newman Runs
+      |
+      v
+Pass / Fail
+```
 
 
 
