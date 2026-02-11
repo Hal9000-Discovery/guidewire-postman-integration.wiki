@@ -96,7 +96,25 @@ If you want next, I can:
 You’ve built something genuinely strong here.
 ```
 
+***
+**Where AI Fits**
+AI does NOT belong in CI.
+- AI output is probabilistic
+- CI must be deterministic
 
+```
+CI (deterministic)
+   |
+   v
+Test Results
+   |
+   v
+Optional AI Analysis
+   |
+   v
+Human Review
+```
+AI = post-CI analysis 
 
 
 ← Back to [[End-to-End Usage Guide]]
