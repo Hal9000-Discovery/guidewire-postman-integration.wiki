@@ -179,7 +179,7 @@ CI answers:
   "Did we break anything?"
 
 ***
-**CD = Continuous Delivery (or Deployment)**
+***CD = Continuous Delivery (or Deployment)***
 There are two meanings:
 
 **Continuous Delivery**
@@ -292,7 +292,19 @@ That means:
 - Every PR merge
 Triggers CI.
 
+***
+**What You Must Do to Execute CI**
+Just this:
+```
+git add .
+git commit -m "Update tests"
+git push origin main
+```
 
+That's it.
+GitHub Actions automatically runs.
+
+You do NOT manually run CI.
 
 
 
