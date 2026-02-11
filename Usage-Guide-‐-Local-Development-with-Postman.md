@@ -78,6 +78,7 @@ Move to the next step only when:
 
 
 
+<img width="1807" height="869" alt="Postman Collection and test" src="https://github.com/user-attachments/assets/4296173f-5dfe-49e8-acc7-759d6676baaa" />
 
 
 
