@@ -134,13 +134,16 @@ git add .gitignore
 git commit -m "Ignore Newman generated results file"
 git push origin main
 ````
+
+
 Commit and push
+
 <img width="625" height="1014" alt="GitBash_commit and push" src="https://github.com/user-attachments/assets/09264918-6cb6-489a-8b4c-8728f8647c01" />
 
 
 
 ***
-Here's the actual flow:
+Here's the actual flow: Continuous Integration
 
 ```
 Local Postman Tests
@@ -160,6 +163,140 @@ Newman Runs
       v
 Pass / Fail
 ```
+***
+**What CI and CD Actually Mean**
+
+***CI = Continuous Integration***
+- Automatically test your code every time changes are merged.
+
+In your project:
+- You push Postman collection changes
+- GitHub automatically runs Newman
+- If tests fail -> build fails
+
+CI answers:
+
+  "Did we break anything?"
+
+***
+**CD = Continuous Delivery (or Deployment)**
+There are two meanings:
+
+**Continuous Delivery**
+Code is:
+- Tested automatically
+- Ready to deploy
+- But not deployed automatically
+
+**Continuous Deployment**
+Code is:
+- Tested
+- Automatically deployed to production
+
+***
+**In this project**
+There is currently CI, but not CD because
+- don't deploy a backend
+- don't deploy an API
+- are testing mocks
+
+
+***
+**What Yoy need for CI to Work**
+
+To execute CI in GitHub:
+
+**1. A GitHub repository**
+```
+guidewire-postman-integration
+```
+
+**2. A GitHub Actions workflow file**
+```
+.github/workflows/postman-ci.yml
+```
+
+```
+name: PolicyCenter API CI
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+
+jobs:
+  run-postman-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+
+      - name: Install Newman
+        run: npm install -g newman
+
+      - name: Run PolicyCenter API Tests
+        run: |
+          newman run policycenter-tests/PolicyCenter_API_Tests.postman_collection.json \
+            -e policycenter-tests/PolicyCenter-Test.postman_environment.json
+
+
+
+      # Temporary override with hardcoded mock server URL
+      #- name: Run PolicyCenter API Tests
+      #  run: |
+      #    newman run policycenter-tests/PolicyCenter_API_Tests.postman_collection.json \
+      #      --env-var pc_base_url=https://9045c893-f038-466b-b352-7888bc441db9.mock.pstmn.io
+
+  docker-release-tests:
+    name: Run PolicyCenter Tests via Docker (Release)
+    runs-on: ubuntu-latest
+    if: github.event_name == 'release'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Docker image for release
+        run: |
+          docker build -t policycenter-tests:${{ github.ref_name }} .
+
+      - name: Run Docker container
+        run: |
+          docker run --rm policycenter-tests:${{ github.ref_name }}
+```
+***
+**3. A Trigger
+
+```
+name: Postman CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+```
+
+That means:
+- Every push
+- Every PR merge
+Triggers CI.
+
+
+
+
+
+
 
 
 
