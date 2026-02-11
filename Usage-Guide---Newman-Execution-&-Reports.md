@@ -50,11 +50,31 @@ The JSON file becomes:
 - Input for jq
 - Input for AI-assisted analysis
 
+***
+** Run Postman Tests with Newman
+# Purpose
+Newman executes Postman collections non-interactively.
+
+**Newman Command (Local or CI)**
+
+```
+newman run policycenter-tests/PolicyCenter_API_Tests.postman_collection.json \
+  --environment policycenter-tests/PolicyCenter-Test.postman_environment.json \
+  --reporters cli,json \
+  --reporter-json-export newman-results.json
+```
+
+**When to Use Newman**
+- CI pipelines
+- Regression testing
+- Repeatable, scriptable runs
+
+***
+**GitHub Actions YAML (Relevant Snippets)
+# Purpose
+
+
+
+
 ← Next: [[Usage Guide – AI-Assisted Analysis with LM Studio]]
-
-
-
-
-
-
 ← Back to [[End-to-End Usage Guide]]
