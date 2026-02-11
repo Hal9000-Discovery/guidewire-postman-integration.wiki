@@ -1,1 +1,0 @@
-Step 1: Design and Run Tests in Postman (Local)
