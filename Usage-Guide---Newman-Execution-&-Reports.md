@@ -30,6 +30,8 @@ newman run PolicyCenter_API_Tests.postman_collection.json \
   --environment PolicyCenter-Test.postman_environment.json \
   --reporters cli,json \
   --reporter-json-export newman-results.json
+---
+
 
 ***
 ** Output Types
