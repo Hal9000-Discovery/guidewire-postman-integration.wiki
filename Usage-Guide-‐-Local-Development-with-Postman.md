@@ -39,6 +39,46 @@ PolicyCenter_API_Tests
 ├── 04_NegativeScenarios
 └── 99_AI_Assistants
 ```
+***
+**Add Assertions**
+Assertions validate behavior, not just responses.
+
+Example:
+```
+pm.test("Status code is 200", () => {
+  pm.response.to.have.status(200);
+});
+
+pm.test("Policy number is present", () => {
+  const json = pm.response.json();
+  pm.expect(json.policyNumber).to.exist;
+});
+```
+***
+**Use Environments**
+Always use environment variables instead of hard-coded values:
+```
+{{base_url}}
+{{policy_number}}
+```
+This enables resuse across:
+- Mock servers
+- Local runs
+- CI execution
+
+***
+**Exit Criteria**
+Move to the next step only when:
+- Requests pass consistently
+- Assertions behave as expected
+- No manual tweaks are required between runs
+
+← Next: [[Usage Guide – Mock Servers Setup]]
+
+
+
+
+
 
 
 ← Back to [[End-to-End Usage Guide]]
